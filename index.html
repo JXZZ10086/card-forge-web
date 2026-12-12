@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#f4f4f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#131417" media="(prefers-color-scheme: dark)" />
+    <title>卡牌工坊 · 炉石传说卡牌制作</title>
+    <meta name="description" content="炉石传说卡牌制作工具的重制版：即时预览、可搜索选择器、插画工作区与文字稿批量生成。" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="卡牌工坊" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232563eb'/%3E%3Cpath d='M16 7l2.6 6.4L25 16l-6.4 2.6L16 25l-2.6-6.4L7 16l6.4-2.6z' fill='%23fff'/%3E%3C/svg%3E" />
+    <script>
+      // 在首帧前应用主题，避免深色模式闪白
+      try {
+        const mode = localStorage.getItem('cardforge:theme') || 'system'
+        const dark =
+          mode === 'dark' ||
+          (mode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+        document.documentElement.style.colorScheme = dark ? 'dark' : 'light'
+      } catch (err) {
+        /* ignore */
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-TBGt7aya.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D0Mqkx73.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
