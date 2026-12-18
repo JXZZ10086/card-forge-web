@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "latest": "2026-12-07",
+  "weeks": [
+    {
+      "week": "2026-12-07",
+      "weekLabel": "2026.12.07 — 12.13",
+      "issue": 3,
+      "issueLabel": "第 03 期",
+      "title": "社区周报",
+      "summary": "177 件新作，来自 42 位作者",
+      "publishedAt": 1797341703,
+      "pageUrl": "https://jxzz10086.github.io/card-forge-web/weekly/03/"
+    },
+    {
+      "week": "2026-11-30",
+      "weekLabel": "2026.11.30 — 12.06",
+      "issue": 2,
+      "issueLabel": "第 02 期",
+      "title": "社区周报",
+      "summary": "511 件新作，来自 72 位作者",
+      "publishedAt": 1797340188,
+      "pageUrl": "https://jxzz10086.github.io/card-forge-web/weekly/02/"
+    },
+    {
+      "week": "2026-11-23",
+      "weekLabel": "2026.11.23 — 11.29",
+      "issue": 1,
+      "issueLabel": "第 01 期",
+      "title": "社区周报",
+      "summary": "233 件新作，来自 45 位作者",
+      "publishedAt": 1797340003,
+      "pageUrl": "https://jxzz10086.github.io/card-forge-web/weekly/01/"
+    }
+  ]
+}
