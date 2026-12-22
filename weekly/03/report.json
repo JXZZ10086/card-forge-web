@@ -1,0 +1,475 @@
+{
+  "schema": 1,
+  "week": "2026-12-07",
+  "end": "2026-12-14",
+  "weekLabel": "2026.12.07 — 12.13",
+  "title": "社区周报",
+  "summary": "177 件新作，来自 42 位作者",
+  "lead": "上周 HSD 社区共出现 177 件新投稿，来自 42 位作者，平均每人 4.2 件。新作最多的是周一（73 件）。新作里 151 件收到过评分，读者一共打出 367 个分数、留下 142 条文字评价（均截至抓取时）。",
+  "publishedAt": 1797341703,
+  "issue": 3,
+  "issueLabel": "第 03 期",
+  "pageUrl": "https://jxzz10086.github.io/card-forge-web/weekly/03/",
+  "stats": {
+    "newWorks": 177,
+    "authors": 42,
+    "perAuthor": 4.2,
+    "ratedWorks": 151,
+    "ratedPct": 85.3,
+    "readerScores": 367,
+    "readerReviews": 142,
+    "updatedOld": 22,
+    "voters": 367
+  },
+  "daily": {
+    "bars": [
+      {
+        "label": "周一",
+        "value": 73
+      },
+      {
+        "label": "周二",
+        "value": 31
+      },
+      {
+        "label": "周三",
+        "value": 39
+      },
+      {
+        "label": "周四",
+        "value": 14
+      },
+      {
+        "label": "周五",
+        "value": 15
+      },
+      {
+        "label": "周六",
+        "value": 1
+      },
+      {
+        "label": "周日",
+        "value": 4
+      }
+    ],
+    "notes": [
+      "周一 73 件（占全周 41.2%）是新作最多的一天；周一至周三合计 143 件，占 80.8%；周六、周日合计 5 件。",
+      "另有 22 件更早发布的老作品在本周更新。"
+    ]
+  },
+  "types": {
+    "rows": [
+      {
+        "type": "单卡",
+        "kind": "single",
+        "count": 129,
+        "rated": 111,
+        "avgMean": 2.14,
+        "voters": 284,
+        "textOnly": 40
+      },
+      {
+        "type": "多卡",
+        "kind": "multi",
+        "count": 15,
+        "rated": 11,
+        "avgMean": 3.1,
+        "voters": 37,
+        "textOnly": 3
+      },
+      {
+        "type": "思路",
+        "kind": "idea",
+        "count": 32,
+        "rated": 28,
+        "avgMean": 2.14,
+        "voters": 44,
+        "textOnly": 5
+      },
+      {
+        "type": "特殊",
+        "kind": "special",
+        "count": 1,
+        "rated": 1,
+        "avgMean": 4,
+        "voters": 2,
+        "textOnly": 0
+      },
+      {
+        "type": "梗",
+        "kind": "meme",
+        "count": 0,
+        "rated": 0,
+        "avgMean": null,
+        "voters": 0,
+        "textOnly": 0
+      }
+    ],
+    "notes": [
+      "单卡拿走了 72.9% 的投稿和 77.4% 的打分人次。",
+      "多卡有 15 件，其中 11 件有人打分，均分 3.10，高于单卡的 2.14。",
+      "特殊类 1 件、2 人次打分，样本小，只作参考。"
+    ]
+  },
+  "scores": {
+    "bins": [
+      14,
+      11,
+      31,
+      38,
+      87,
+      70,
+      50,
+      23,
+      28,
+      5,
+      10
+    ],
+    "total": 367,
+    "mean": 2.34,
+    "median": 2.5,
+    "highPct": 18,
+    "lowPct": 25.6,
+    "notes": [
+      "读者评分分布：2 分最多（87 个），2.5 分其次（70 个）；平均 2.34，中位数 2.5。3.5 分及以上占 18.0%，2 分以下占 25.6%。",
+      "均分是站方剔除作者自评后的作品均值；文字评价与评分记录已剔除作者自评。"
+    ]
+  },
+  "topRated": {
+    "items": [
+      {
+        "rank": 1,
+        "tag": "AuGt",
+        "name": "双喜临门",
+        "type": "单卡",
+        "kind": "single",
+        "author": "帕奇斯",
+        "mean": 3.5,
+        "voters": 5,
+        "readerTextCount": 1
+      },
+      {
+        "rank": 2,
+        "tag": "htHg",
+        "name": "献给阿尔吉侬的花束",
+        "type": "单卡",
+        "kind": "single",
+        "author": "莱拉",
+        "mean": 3.5,
+        "voters": 5,
+        "readerTextCount": 1
+      },
+      {
+        "rank": 3,
+        "tag": "QTJF",
+        "name": "深潜渔夫纳特",
+        "type": "单卡",
+        "kind": "single",
+        "author": "白面绅士",
+        "mean": 3.42,
+        "voters": 6,
+        "readerTextCount": 3
+      },
+      {
+        "rank": 4,
+        "tag": "D7Mj",
+        "name": "公平的恶魔",
+        "type": "单卡",
+        "kind": "single",
+        "author": "星芒月幻",
+        "mean": 3.36,
+        "voters": 7,
+        "readerTextCount": 1
+      },
+      {
+        "rank": 5,
+        "tag": "7sf6",
+        "name": "古巨生物全卡",
+        "type": "多卡",
+        "kind": "multi",
+        "author": "勾勾",
+        "mean": 3.33,
+        "voters": 6,
+        "readerTextCount": 4
+      }
+    ],
+    "lowVotes": [
+      {
+        "tag": "kOri",
+        "name": "拓展包：冰封时代",
+        "type": "多卡",
+        "mean": 4.5,
+        "voters": 3
+      },
+      {
+        "tag": "8zvK",
+        "name": "艾泽拉斯达人秀",
+        "type": "多卡",
+        "mean": 4.25,
+        "voters": 2
+      },
+      {
+        "tag": "Qpq9",
+        "name": "星光蛋包饭",
+        "type": "特殊",
+        "mean": 4,
+        "voters": 2
+      }
+    ],
+    "notes": [
+      "票少但分高的还有：《拓展包：冰封时代》4.50（3 人）、《艾泽拉斯达人秀》4.25（2 人）、《星光蛋包饭》4.00（2 人）。样本小，只作参考。"
+    ]
+  },
+  "featured": [
+    {
+      "tag": "AuGt",
+      "name": "双喜临门",
+      "type": "单卡",
+      "kind": "single",
+      "author": "帕奇斯",
+      "createdAt": 1796572942,
+      "createdLabel": "12-07",
+      "mean": 3.5,
+      "voters": 5,
+      "readerTextCount": 1,
+      "image": "assets/AuGt.webp",
+      "text": "锦标赛单卡赛道:战吼地标",
+      "quotes": [
+        {
+          "who": "幻空夕痕",
+          "points": 5,
+          "text": "神中神，开炒"
+        }
+      ]
+    },
+    {
+      "tag": "htHg",
+      "name": "献给阿尔吉侬的花束",
+      "type": "单卡",
+      "kind": "single",
+      "author": "莱拉",
+      "createdAt": 1796579067,
+      "createdLabel": "12-07",
+      "mean": 3.5,
+      "voters": 5,
+      "readerTextCount": 1,
+      "image": "assets/htHg.webp",
+      "text": "",
+      "quotes": [
+        {
+          "who": "超越1524",
+          "points": 3,
+          "text": "感觉有点难用"
+        }
+      ]
+    },
+    {
+      "tag": "QTJF",
+      "name": "深潜渔夫纳特",
+      "type": "单卡",
+      "kind": "single",
+      "author": "白面绅士",
+      "createdAt": 1796786520,
+      "createdLabel": "12-09",
+      "mean": 3.42,
+      "voters": 6,
+      "readerTextCount": 3,
+      "image": "assets/QTJF.webp",
+      "text": "",
+      "quotes": [
+        {
+          "who": "超越1524",
+          "points": 4,
+          "text": "我宁可重塑经典只有这一张牌"
+        },
+        {
+          "who": "超级以撒男孩",
+          "points": 3,
+          "text": "重塑经典的一个好开始，如果是好结束就好了"
+        },
+        {
+          "who": "凌列韵",
+          "points": 2.5,
+          "text": "有钓底的意向，比较好的重塑经典"
+        }
+      ]
+    }
+  ],
+  "discussed": [
+    {
+      "tag": "pueP",
+      "name": "龙东西",
+      "type": "单卡",
+      "kind": "single",
+      "author": "狗头",
+      "createdAt": 1796746430,
+      "createdLabel": "12-09",
+      "mean": 2,
+      "voters": 10,
+      "readerTextCount": 9,
+      "image": "assets/pueP.webp",
+      "text": "",
+      "quotes": [
+        {
+          "who": "Nine",
+          "points": 4,
+          "text": "真看出点东西了"
+        },
+        {
+          "who": "茅坑",
+          "points": 3.5,
+          "text": "难道龙东西真的有东西"
+        },
+        {
+          "who": "梦里奚",
+          "points": 3,
+          "text": "风味九级寒"
+        },
+        {
+          "who": "邪神小脑",
+          "points": 2,
+          "text": "鲨东西"
+        }
+      ]
+    },
+    {
+      "tag": "5a9K",
+      "name": "赶海",
+      "type": "单卡",
+      "kind": "single",
+      "author": "格林·曼",
+      "createdAt": 1796664140,
+      "createdLabel": "12-08",
+      "mean": 1.5,
+      "voters": 6,
+      "readerTextCount": 5,
+      "image": "assets/5a9K.webp",
+      "text": "",
+      "quotes": [
+        {
+          "who": "糖纸风筝",
+          "points": 3,
+          "text": "我召唤四支鳌龙虾把你钳出战场"
+        },
+        {
+          "who": "幻空夕痕",
+          "points": 1.5,
+          "text": "不能吃差评，但是学到知识了加0.5。"
+        },
+        {
+          "who": "秋风落叶",
+          "points": 1,
+          "text": "毒到我了"
+        },
+        {
+          "who": "雨季",
+          "points": 1,
+          "text": "我赶你的那个"
+        }
+      ]
+    }
+  ],
+  "authors": {
+    "rows": [
+      {
+        "name": "帕奇斯",
+        "works": 33,
+        "byType": {
+          "单卡": 11,
+          "思路": 22
+        }
+      },
+      {
+        "name": "白面绅士",
+        "works": 22,
+        "byType": {
+          "单卡": 17,
+          "多卡": 2,
+          "思路": 3
+        }
+      },
+      {
+        "name": "勾勾",
+        "works": 11,
+        "byType": {
+          "单卡": 1,
+          "多卡": 9,
+          "思路": 1
+        }
+      },
+      {
+        "name": "幻空夕痕",
+        "works": 10,
+        "byType": {
+          "单卡": 9,
+          "特殊": 1
+        }
+      },
+      {
+        "name": "丩卩夂忄",
+        "works": 9,
+        "byType": {
+          "单卡": 8,
+          "多卡": 1
+        }
+      },
+      {
+        "name": "牢卡",
+        "works": 8,
+        "byType": {
+          "单卡": 8
+        }
+      },
+      {
+        "name": "拉祖尔老公",
+        "works": 7,
+        "byType": {
+          "单卡": 7
+        }
+      },
+      {
+        "name": "TOMORIN",
+        "works": 5,
+        "byType": {
+          "单卡": 5
+        }
+      },
+      {
+        "name": "llt",
+        "works": 5,
+        "byType": {
+          "单卡": 5
+        }
+      },
+      {
+        "name": "名命末",
+        "works": 5,
+        "byType": {
+          "单卡": 5
+        }
+      },
+      {
+        "name": "寒森斯特",
+        "works": 5,
+        "byType": {
+          "单卡": 2,
+          "多卡": 1,
+          "思路": 2
+        }
+      }
+    ],
+    "maxWorks": 33
+  },
+  "authorNotes": [
+    "前三名贡献了 37.3%：帕奇斯 33 件、白面绅士 22 件、勾勾 11 件，合计 66 件；投稿 5 件以上的 11 位作者合计 120 件，占全周 67.8%。共有 42 位作者投稿，其中 14 位只投了 1 件。",
+    "无图作品 48 件，占 27.1%；其中单卡 40 件、思路 5 件。无图与有图作品的均分分别为 2.22 和 2.22，平均打分人数分别为 1.38 和 2.33。",
+    "产量前五里，白面绅士的均分最高：21 件有评分作品均分 2.80；之后是幻空夕痕 2.58（9 件有评分）、勾勾 2.34（7 件有评分）、帕奇斯 2.19（32 件有评分）、丩卩夂忄 1.83（8 件有评分）。"
+  ],
+  "notes": [
+    "统计窗口：2026.12.07 — 12.13（周一 00:00 至下周一 00:00，北京时间，左闭右开）。新作按 createdAt 归周；更早发布但本周改过的老作按 updatedAt 归周，共 22 件。",
+    "数据源：HSD 社区只读接口，登录态令牌。列表 GET /api/cards（每页 100，共 10 页、929 件可见作品）＋详情 GET /api/cards/{tag} 177 次（上周新作逐件），串行间隔约 650ms，无写操作。",
+    "抓取时间：2026-12-15 21:35。均分、评分人数与文字评价条数均为抓取时累计值；文字评价与评分记录剔除作者自评。",
+    "覆盖范围：评分、评分分布与评价摘录仅统计上周新作；上周更新过的老作只计入更新数量，不抓取老作本周新收到的评分、评价。",
+    "公开与一致：每期发布后为冻结快照；App 与网页读取同一份数据，不随登录身份、角色或管理员权限变化。"
+  ]
+}
